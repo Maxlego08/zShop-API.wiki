@@ -3,7 +3,7 @@ Welcome to the zShop-API wiki!
 
 
 
-# Type of messages:
+# Errors messages:
 
 ## You cannot access a shop inventory if you have already opened an inventory of type SELL or BUY. Contact an administrator to correct the problem.
 
