@@ -92,3 +92,19 @@ items:
     slot: 65
 ```
 As you can see here, the inventory will have several pages and it is still possible to navigate between the pages with the NEXT and PREVIOUS buttons. For your inventory to be multiple pages you must define a slot greater than the number of slots available in your inventory. Here we have 54 slots, so just do ``slot + (inventorySize * (page - 1))`` so here we get: ``11 + (54 * (2 - 1)) = 65``.
+
+All you have to do is add the name of the inventory file in the config.yml file:
+```yml
+categories:    
+ - "ores"
+ - "redstone"
+ - "farm"
+ - "foods"
+ - "miscellaneous"
+ - "mobs"
+ - "buy"
+ - "sell"
+ - "blocks"
+ - "confirm"
+ - "example" #Add your inventory file name here
+```
