@@ -1,21 +1,21 @@
 # Button types:
 
-* <a href="#NONE">NONE</a>
-* <a href="#NONE_SLOT">NONE_SLOT</a>
-* <a href="#BACK">BACK</a>
-* <a href="#HOME">HOME</a>
-* <a href="#PREVIOUS">PREVIOUS</a>
-* <a href="#NEXT">NEXT</a>
-* <a href="#ITEM">ITEM</a>
-* <a href="#ITEM_CONFIRM">ITEM_CONFIRM</a>
-* <a href="#INVENTORY">INVENTORY</a>
-* <a href="#BUY_CONFIRM">BUY_CONFIRM</a>
-* <a href="#SELL_CONFIRM">SELL_CONFIRM</a>
-* <a href="#ADD">ADD</a>
-* <a href="#REMOVE">REMOVE</a>
-* <a href="#SET_TO_MAX">SET_TO_MAX</a>
-* <a href="#SET_TO_MIN">SET_TO_MIN</a>
-* <a href="#SHOW_ITEM">SHOW_ITEM</a>
+* <a href="#NONE-top">NONE</a>
+* <a href="#NONE_SLOT-top">NONE_SLOT</a>
+* <a href="#BACK-top">BACK</a>
+* <a href="#HOME-top">HOME</a>
+* <a href="#PREVIOUS-top">PREVIOUS</a>
+* <a href="#NEXT-top">NEXT</a>
+* <a href="#ITEM-top">ITEM</a>
+* <a href="#ITEM_CONFIRM-top">ITEM_CONFIRM</a>
+* <a href="#INVENTORY-top">INVENTORY</a>
+* <a href="#BUY_CONFIRM-top">BUY_CONFIRM</a>
+* <a href="#SELL_CONFIRM-top">SELL_CONFIRM</a>
+* <a href="#ADD-top">ADD</a>
+* <a href="#REMOVE-top">REMOVE</a>
+* <a href="#SET_TO_MAX-top">SET_TO_MAX</a>
+* <a href="#SET_TO_MIN-top">SET_TO_MIN</a>
+* <a href="#SHOW_ITEM-top">SHOW_ITEM</a>
 
 ##
 
