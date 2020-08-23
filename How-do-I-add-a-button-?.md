@@ -272,3 +272,47 @@ removeone:
 
 Value:
 - ``amount`` The number you want to remove to the item.
+
+## SET_TO_MAX
+
+Description:
+- Allows to set the item to the maximum number where it can be (default 64). Attention you can only use this type in an inventory of type SELL or BUY.
+
+Example:
+```yml
+settomax:
+  item:
+    material: GREEN_STAINED_GLASS_PANE
+    name: "&aSet to %maxStack%"
+  type: SET_TO_MAX
+  slot: 26
+```
+
+## SET_TO_ONE
+
+Description:
+- Allows to set the item to 1. Attention you can only use this type in an inventory of type SELL or BUY.
+
+Example:
+```yml
+settoone:
+  item:
+    material: RED_STAINED_GLASS_PANE
+    name: "&cSet to 1"
+  type: SET_TO_ONE
+  slot: 18
+```
+
+## SHOW_ITEM
+
+Description:
+- Allows you to see the item you are about to buy. Attention you can only use this type in BUY, SELL, or CONFIRM inventories.
+
+Example:
+```yml
+show:
+  type: SHOW_ITEM
+  slot: 22
+  lore:
+    - "&eBuy price&8: &b%buyPrice%%currency%"
+```
