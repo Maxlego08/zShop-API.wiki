@@ -1,3 +1,5 @@
+Buttons are the basic foundation of the plugin, they are very important to be able to manage your configuration. Here you have all available button types and an example of their use.
+
 # Button types:
 
 * <a href="#NONE-top">NONE</a>
