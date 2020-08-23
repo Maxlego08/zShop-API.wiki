@@ -19,7 +19,18 @@ Buttons are the basic foundation of the plugin, they are very important to be ab
 * <a href="#SET_TO_MIN-top">SET_TO_MIN</a>
 * <a href="#SHOW_ITEM-top">SHOW_ITEM</a>
 
+
 ##
+
+## Default (<a href="#button-types">top</a>)
+
+Here is the information that is valid for all button types.
+* ``type`` Sets the type of the button.
+* ``slot`` Sets the button slot.
+* ``item`` Allows you to define the item to be displayed (<a href="https://github.com/Maxlego08/zShop-API/wiki/How-do-I-add-an-item">Add an item</a>)
+* ``permission`` Allows you to give permission to the.
+* ``elseMessage`` Allows you to send a message to the user when they do not have permission to click a button.
+* ``else`` Displays another button if the user does not have permission.
 
 ## NONE (<a href="#button-types">top</a>)
 
