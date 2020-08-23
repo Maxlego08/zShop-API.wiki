@@ -3,19 +3,19 @@
 * <a href="#NONE">NONE</a>
 * <a href="#NONE_SLOT">NONE_SLOT</a>
 * <a href="#BACK">BACK</a>
-* HOME
-* PREVIOUS
-* NEXT
-* ITEM
-* ITEM_CONFIRM
-* INVENTORY
-* BUY_CONFIRM
-* SELL_CONFIRM
-* ADD
-* REMOVE
-* SET_TO_MAX
-* SET_TO_MIN
-* SHOW_ITEM
+* <a href="#HOME">HOME</a>
+* <a href="#PREVIOUS">PREVIOUS</a>
+* <a href="#NEXT">NEXT</a>
+* <a href="#ITEM">ITEM</a>
+* <a href="#ITEM_CONFIRM">ITEM_CONFIRM</a>
+* <a href="#INVENTORY">INVENTORY</a>
+* <a href="#BUY_CONFIRM">BUY_CONFIRM</a>
+* <a href="#SELL_CONFIRM">SELL_CONFIRM</a>
+* <a href="#ADD">ADD</a>
+* <a href="#REMOVE">REMOVE</a>
+* <a href="#SET_TO_MAX">SET_TO_MAX</a>
+* <a href="#SET_TO_MIN">SET_TO_MIN</a>
+* <a href="#SHOW_ITEM">SHOW_ITEM</a>
 
 ##
 
@@ -71,5 +71,20 @@ back:
     material: BARRIER
     name: "&cBack"
   type: BACK
+  slot: 49
+```
+
+## HOME
+
+Description:
+- Returns to the main inventory.
+
+Example:
+```yml
+home:
+  item:
+    material: BARRIER
+    name: "&eHome"
+  type: HOME
   slot: 49
 ```
