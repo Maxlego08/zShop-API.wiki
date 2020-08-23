@@ -19,7 +19,7 @@
 
 ##
 
-## NONE
+## NONE (<a href="#button-types">top</a>)
 
 Description:
 - This type allows you to display a single item, no interaction is possible.
@@ -34,7 +34,7 @@ example:
   slot: 0
 ```
 
-## NONE_SLOT
+## NONE_SLOT (<a href="#button-types">top</a>)
 
 Description:
 - The type with the same works as the NONE type but allows to display the same item on several slots, attention the type does not work in multipage.
@@ -59,7 +59,7 @@ slots:
     - 8
 ```
 
-## BACK
+## BACK (<a href="#button-types">top</a>)
 
 Description:
 - Returns to the previous inventory.
@@ -74,7 +74,7 @@ back:
   slot: 49
 ```
 
-## HOME
+## HOME (<a href="#button-types">top</a>)
 
 Description:
 - Returns to the main inventory.
@@ -89,7 +89,7 @@ home:
   slot: 49
 ```
 
-## PREVIOUS
+## PREVIOUS (<a href="#button-types">top</a>)
 
 Description:
 - Returns to the previous page
@@ -104,7 +104,7 @@ previous:
   slot: 48
 ```
 
-## NEXT
+## NEXT (<a href="#button-types">top</a>)
 
 Description:
 - Go to the next page
@@ -119,7 +119,7 @@ next:
   slot: 50
 ```
 
-## ITEM
+## ITEM (<a href="#button-types">top</a>)
 
 Description:
 - Allows you to sell items or commands. 
@@ -147,7 +147,7 @@ Values:
 - ``buyCommands`` Enables you to run a purchase order list during purchasing.
 - ``sellCommands`` Enables you to run a purchase order list during sale.
 
-## ITEM_CONFIRM
+## ITEM_CONFIRM (<a href="#button-types">top</a>)
 
 Description:
 - Same type as ITEM but here you can only buy the item with a confirmation inventory.
@@ -170,7 +170,7 @@ Example:
   slot: 22
 ```
 
-## INVENTORY
+## INVENTORY (<a href="#button-types">top</a>)
 
 Description:
 - Allows you to move between inventories. Please note that you can only move between inventories with a default type, otherwise you may get errors.
@@ -191,7 +191,7 @@ block:
 Value:
 - ``inventory`` Allows you to define the name of the inventory to which you want to go.
 
-## BUY_CONFIRM
+## BUY_CONFIRM (<a href="#button-types">top</a>)
 
 Description:
 - Allows you to confirm the purchase. Attention, you can only use this type of button in an inventory of type BUY and CONFIRM.
@@ -206,7 +206,7 @@ accept:
   slot: 41
 ```
 
-## SELL_CONFIRM
+## SELL_CONFIRM (<a href="#button-types">top</a>)
 
 Description:
 - Allows you to confirm the sale. Attention, you can only use this type of button in an inventory of type SELL.
@@ -221,7 +221,7 @@ accept:
   slot: 41
 ```
 
-## ADD
+## ADD (<a href="#button-types">top</a>)
 
 Description:
 - Allows you to add a certain number to the item you want to buy or sell. Attention you can only use this type in an inventory of type SELL or BUY.
@@ -247,7 +247,7 @@ addten:
 Value:
 - ``amount`` The number you want to add to the item.
 
-## REMOVE
+## REMOVE (<a href="#button-types">top</a>)
 
 Description:
 - Allows you to remove a certain number to the item you want to buy or sell. Attention you can only use this type in an inventory of type SELL or BUY.
@@ -273,7 +273,7 @@ removeone:
 Value:
 - ``amount`` The number you want to remove to the item.
 
-## SET_TO_MAX
+## SET_TO_MAX (<a href="#button-types">top</a>)
 
 Description:
 - Allows to set the item to the maximum number where it can be (default 64). Attention you can only use this type in an inventory of type SELL or BUY.
@@ -288,7 +288,7 @@ settomax:
   slot: 26
 ```
 
-## SET_TO_ONE
+## SET_TO_ONE (<a href="#button-types">top</a>)
 
 Description:
 - Allows to set the item to 1. Attention you can only use this type in an inventory of type SELL or BUY.
@@ -303,7 +303,7 @@ settoone:
   slot: 18
 ```
 
-## SHOW_ITEM
+## SHOW_ITEM (<a href="#button-types">top</a>)
 
 Description:
 - Allows you to see the item you are about to buy. Attention you can only use this type in BUY, SELL, or CONFIRM inventories.
