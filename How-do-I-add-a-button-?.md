@@ -169,3 +169,106 @@ Example:
     - "bc %player% just buy %amount% %item% for %price%%currency%"
   slot: 22
 ```
+
+## INVENTORY
+
+Description:
+- Allows you to move between inventories. Please note that you can only move between inventories with a default type, otherwise you may get errors.
+
+Example:
+```yml
+block:
+  item:
+    material: GRASS_BLOCK
+    name: "&aBlocks"
+    lore:
+      - "&7Click to access the blocks"
+  type: INVENTORY
+  inventory: "blocks"
+  slot: 20
+```
+
+Value:
+- ``inventory`` Allows you to define the name of the inventory to which you want to go.
+
+## BUY_CONFIRM
+
+Description:
+- Allows you to confirm the purchase. Attention, you can only use this type of button in an inventory of type BUY and CONFIRM.
+
+Example:
+```yml
+accept:
+  item:
+    material: GREEN_STAINED_GLASS_PANE
+    name: "&aBuy"
+  type: BUY_CONFIRM
+  slot: 41
+```
+
+## SELL_CONFIRM
+
+Description:
+- Allows you to confirm the sale. Attention, you can only use this type of button in an inventory of type SELL.
+
+Example:
+```yml
+accept:
+  item:
+    material: GREEN_STAINED_GLASS_PANE
+    name: "&aSell"
+  type: SELL_CONFIRM
+  slot: 41
+```
+
+## ADD
+
+Description:
+- Allows you to add a certain number to the item you want to buy or sell. Attention you can only use this type in an inventory of type SELL or BUY.
+
+Example:
+```yml
+addone:
+  item:
+    material: YELLOW_STAINED_GLASS_PANE
+    name: "&aAdd 1"
+  type: ADD
+  amount: 1
+  slot: 24
+addten:
+  item:
+    material: LIME_STAINED_GLASS_PANE
+    name: "&aAdd 10"
+  type: ADD
+  amount: 10
+  slot: 25
+```
+
+Value:
+- ``amount`` The number you want to add to the item.
+
+## REMOVE
+
+Description:
+- Allows you to remove a certain number to the item you want to buy or sell. Attention you can only use this type in an inventory of type SELL or BUY.
+
+Example:
+```yml
+removeten:
+  item:
+    material: ORANGE_STAINED_GLASS_PANE
+    name: "&cRemove 10"
+  type: REMOVE
+  amount: 10
+  slot: 19
+removeone:
+  item:
+    material: YELLOW_STAINED_GLASS_PANE
+    name: "&cRemove 1"
+  type: REMOVE
+  amount: 1
+  slot: 20
+```
+
+Value:
+- ``amount`` The number you want to remove to the item.
