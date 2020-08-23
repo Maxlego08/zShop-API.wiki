@@ -1,8 +1,8 @@
 # Button types:
 
 * <a href="#NONE">NONE</a>
-* NONE_SLOT
-* BACK
+* <a href="#NONE_SLOT">NONE_SLOT</a>
+* <a href="#BACK">BACK</a>
 * HOME
 * PREVIOUS
 * NEXT
