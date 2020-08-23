@@ -1,6 +1,6 @@
 # Button types:
 
-* NONE
+* <a href="#NONE">NONE</a>
 * NONE_SLOT
 * BACK
 * HOME
@@ -59,3 +59,17 @@ slots:
     - 8
 ```
 
+## BACK
+
+Description:
+- Returns to the previous inventory.
+
+Example:
+```yml
+back:
+  item:
+    material: BARRIER
+    name: "&cBack"
+  type: BACK
+  slot: 49
+```
