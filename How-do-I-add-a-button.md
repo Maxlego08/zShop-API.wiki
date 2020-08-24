@@ -27,6 +27,7 @@ Buttons are the basic foundation of the plugin, they are very important to be ab
 Here is the information that is valid for all button types.
 * ``type`` Sets the type of the button.
 * ``slot`` Sets the button slot.
+* ``isPermanent`` Allows you to set a button as permanent, so the paging system will not take this button into account (you must set the value to true).
 * ``item`` Allows you to define the item to be displayed (<a href="https://github.com/Maxlego08/zShop-API/wiki/How-do-I-add-an-item">Add an item</a>)
 * ``permission`` Allows you to give permission to the.
 * ``elseMessage`` Allows you to send a message to the user when they do not have permission to click a button.
