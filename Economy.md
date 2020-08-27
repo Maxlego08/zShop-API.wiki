@@ -17,10 +17,10 @@ Here is an example of a class to add your own economy
 public class CustomEconomy implements Listener {
 
 	@EventHandler
-	public void canSell(EconomyHasMoneyEvent event){
+	public void canSell(EconomyMoneyEvent event){
 		Player player = event.getPlayer();
-		//Your method to check if player money
-		event.setHasMoney(true);
+                //Your method of recovering the player's money
+		event.setMoney(500);
 	}
 	
 	@EventHandler
