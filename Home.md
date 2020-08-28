@@ -4,19 +4,19 @@ Welcome to the zShop-API wiki!
 
 ```java
 
-	@Override
-	public void onEnable() {
+@Override
+public void onEnable() {
 
-		ShopManager manager = getProvider(ShopManager.class);
-		InventoryManager inventoryManager = getProvider(InventoryManager.class);
-	}
+	ShopManager manager = getProvider(ShopManager.class);
+	InventoryManager inventoryManager = getProvider(InventoryManager.class);
+}
 
-	protected <T> T getProvider(Class<T> classz) {
-		RegisteredServiceProvider<T> provider = getServer().getServicesManager().getRegistration(classz);
-		if (provider == null)
-			return null;
-		return provider.getProvider() != null ? (T) provider.getProvider() : null;
-	}
+protected <T> T getProvider(Class<T> classz) {
+	RegisteredServiceProvider<T> provider = getServer().getServicesManager().getRegistration(classz);
+	if (provider == null)
+		return null;
+	return provider.getProvider() != null ? (T) provider.getProvider() : null;
+}
 ```
 
 ## Commands
