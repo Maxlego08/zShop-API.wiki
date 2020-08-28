@@ -1,5 +1,24 @@
 Welcome to the zShop-API wiki!
 
+# Get ShopManager and InventoryManager
+
+```java
+
+	@Override
+	public void onEnable() {
+
+		ShopManager manager = getProvider(ShopManager.class);
+		InventoryManager inventoryManager = getProvider(InventoryManager.class);
+	}
+
+	protected <T> T getProvider(Class<T> classz) {
+		RegisteredServiceProvider<T> provider = getServer().getServicesManager().getRegistration(classz);
+		if (provider == null)
+			return null;
+		return provider.getProvider() != null ? (T) provider.getProvider() : null;
+	}
+```
+
 ## Commands
 
 You have the command ``/zpl reload`` to reload the plugin.
