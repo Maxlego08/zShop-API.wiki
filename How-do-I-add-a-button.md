@@ -18,7 +18,7 @@ Buttons are the basic foundation of the plugin, they are very important to be ab
 * <a href="#SET_TO_MAX-top">SET_TO_MAX</a>
 * <a href="#SET_TO_MIN-top">SET_TO_MIN</a>
 * <a href="#SHOW_ITEM-top">SHOW_ITEM</a>
-
+* <a href="#PERFORM_COMMAND-top">PERFORM_COMMAND</a>
 
 ##
 
@@ -331,3 +331,25 @@ show:
   lore:
     - "&eBuy price&8: &b%buyPrice%%currency%"
 ```
+
+## PERFORM_COMMAND (<a href="#button-types">top</a>)
+
+Description:
+- Allows the player to execute commands. And thus to navigate in the inventories of other plugin for example
+
+Example:
+```yml
+commands:
+  type: PERFORM_COMMAND
+  item:
+    material: EMERALD
+    name: "&eClick for execute command"
+  slot: 30
+  commands:
+    - "bc %player% est vraiment trop beau"
+  closeInventory: true
+```
+
+Value:
+- ``commands`` List of commands that will be executed.
+- ``closeInventory`` Allows you to close the inventory before the commands are executed.
