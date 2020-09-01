@@ -23,6 +23,32 @@ protected <T> T getProvider(Class<T> classz) {
 
 You have the command ``/zpl reload`` to reload the plugin.
 
+## Add player HEAD
+
+First, you need to read <a href="https://github.com/Maxlego08/zShop-API/wiki/How-do-I-add-an-item">this</a> to understand how to add items.
+
+Example:
+```yml
+test:
+  item:
+    material: PLAYER_HEAD
+    name: "HEAD&a%player_name%"
+    glow: true
+    lore:
+      - "&7Click to access the mobs"
+  type: NONE
+  slot: 31
+  action: SUPERIOR
+  placeHolder: "%statistic_mine_block%"
+  value: 45
+  else:
+    type: NONE
+    item:
+      material: REDSTONE
+      name: "&cVous n'avez pas la permission !"
+      lore:
+        - "&7Vous avez &f%statistic_mine_block% &7sur &345&7."
+```
 
 ## Errors messages:
 
