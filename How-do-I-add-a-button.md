@@ -32,6 +32,9 @@ Here is the information that is valid for all button types.
 * ``permission`` Allows you to give permission to the.
 * ``elseMessage`` Allows you to send a message to the user when they do not have permission to click a button.
 * ``else`` Displays another button if the user does not have permission.
+* ``action`` Allows you to choose the formula for the verification with place holder, you have SUPERIOR, LOWER, SUPERIOR_OR_EQUAL, LOWER_OR_EQUAL
+* ``placeHolder`` Allows to check an API placeholder variable
+* ``value`` Allows you to set the value for placeholder verification
 
 ## NONE (<a href="#button-types">top</a>)
 
