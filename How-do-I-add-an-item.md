@@ -9,6 +9,7 @@ item:
   data: 0
   durability: 0
   amount: 1
+  glow: true
   lore:
     - "line"
     - "&cred line"
@@ -42,6 +43,11 @@ Allows you to change the durability of items, works only for armor and other ite
 * name
 
 Allows you to change the name of the item, by default the name is null.
+
+* glow
+
+Allows to add an enchantment to the item and to add the HIDE_ENCHANTS flag
+
 
 * lore
 
