@@ -1,6 +1,6 @@
 Welcome to the zShop-API wiki!
 
-# Get ShopManager and InventoryManager
+## Get ShopManager and InventoryManager
 
 ```java
 
