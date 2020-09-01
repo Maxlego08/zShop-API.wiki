@@ -27,6 +27,9 @@ You have the command ``/zpl reload`` to reload the plugin.
 
 First, you need to read <a href="https://github.com/Maxlego08/zShop-API/wiki/How-do-I-add-an-item">this</a> to understand how to add items.
 
+
+You have to add ``HEAD`` in the item name to be able to display the head of the player who opened the GUI.
+
 Example:
 ```yml
 test:
