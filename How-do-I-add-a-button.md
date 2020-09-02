@@ -19,6 +19,7 @@ Buttons are the basic foundation of the plugin, they are very important to be ab
 * <a href="#SET_TO_MIN-top">SET_TO_MIN</a>
 * <a href="#SHOW_ITEM-top">SHOW_ITEM</a>
 * <a href="#PERFORM_COMMAND-top">PERFORM_COMMAND</a>
+* <a href="#ZSPAWNER-top">ZSPAWNER</a>
 
 ##
 
@@ -356,3 +357,26 @@ commands:
 Value:
 - ``commands`` List of commands that will be executed.
 - ``closeInventory`` Allows you to close the inventory before the commands are executed.
+
+## ZSPAWNER (<a href="#button-types">top</a>)
+
+Description:
+- Allows to sell spawners coming from the <a href="https://www.spigotmc.org/resources/69465/">zSpawner</a> plugin, the type extends from the confirm item, so you will have the confirmation mistletoe for the purchase of the spawner.
+- Here is an example of configuration: <a href="https://github.com/Maxlego08/zShop-API/blob/master/inventories/1_13/spawners.yml">https://github.com/Maxlego08/zShop-API/blob/master/inventories/1_13/spawners.yml</a>
+
+Example:
+```yml
+item:
+  material: SPIDER_SPAWN_EGG
+  name: "&fSpider spawner"
+buyPrice: 100.0
+type: ZSPAWNER
+slot: 23
+entity: SPIDER
+zpawnerAction: GIVE
+```
+
+Value:
+- ``entityType`` The type of the entity
+- ``spawnerAction`` The action to buy the spawner, either GIVE or ADD (referring to the /spawners give and /spawners add commands)
+- ``level`` The spawner level, by default 0
