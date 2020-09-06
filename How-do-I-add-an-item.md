@@ -33,6 +33,16 @@ test2:
   slot: 33
 ```
 
+Example player head:
+```java
+test3:
+  item:
+    material: PLAYER_HEAD
+    url: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTM2ZTk0ZjZjMzRhMzU0NjVmY2U0YTkwZjJlMjU5NzYzODllYjk3MDlhMTIyNzM1NzRmZjcwZmQ0ZGFhNjg1MiJ9fX0="
+  type: NONE
+  slot: 34
+```
+
 # Now let's move on to the explanation of each element
 
 * material
