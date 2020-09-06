@@ -21,6 +21,18 @@ item:
     - HIDE_ENCHANTS
 ```
 
+Example <a href="https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionType.html">potion</a>:
+```yml
+test2:
+  item:
+    material: POTION
+    potion: "SPEED"
+    splash: true
+    extended: true
+  type: NONE
+  slot: 33
+```
+
 # Now let's move on to the explanation of each element
 
 * material
