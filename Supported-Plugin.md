@@ -3,8 +3,15 @@
 ```yml
 item:
   material: hdb:<head id>
-buyPrice: 10.0
-sellPrice: 0.5
-type: ITEM
+type: NONE
+slot: 0
+```
+
+## EpicHead
+
+```yml
+item:
+  material: eh:<head id>
+type: NONE
 slot: 0
 ```
