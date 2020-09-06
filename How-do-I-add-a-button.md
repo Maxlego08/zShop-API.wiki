@@ -355,7 +355,8 @@ commands:
 ```
 
 Value:
-- ``commands`` List of commands that will be executed.
+- ``commands`` List of commands that will be executed by player.
+- ``consoleCommands`` List of commands that will be executed by console.
 - ``closeInventory`` Allows you to close the inventory before the commands are executed.
 
 ## ZSPAWNER (<a href="#button-types">top</a>)
