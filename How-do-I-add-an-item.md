@@ -86,7 +86,7 @@ This option is available for servers greater than or equal to the 1.8. List of f
 
 # Developer - Loading and saving an itemtack
 
-To save and load an item you will have to use the <a href="https://github.com/Maxlego08/TemplatePlugin/blob/master/src/fr/maxlego08/template/zcore/utils/loader/ItemStackYAMLoader.java">ItemStackYAMLoader</a> class
+To save and load an item you will have to use the <a href="https://github.com/Maxlego08/TemplatePlugin/blob/master/src/fr/maxlego08/template/zcore/utils/loader/ItemStackLoader.java">ItemStackLoader</a> class
 
 ```java
 //Create class
