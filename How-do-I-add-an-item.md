@@ -1,6 +1,6 @@
 This page is valid for all plugins using the template developed by maxlego08 and using the loader system for itemstacks.
 
-# Example:
+## Example:
 Here is an example of an item in a yml file: 
 
 ```yml
@@ -21,7 +21,7 @@ item:
     - HIDE_ENCHANTS
 ```
 
-Example <a href="https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionType.html">potion</a>:
+## Example <a href="https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionType.html">potion</a>:
 ```yml
 test2:
   item:
@@ -33,7 +33,7 @@ test2:
   slot: 33
 ```
 
-Example player head:
+## Example player head:
 ```java
 test3:
   item:
