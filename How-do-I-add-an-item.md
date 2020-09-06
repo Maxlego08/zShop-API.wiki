@@ -90,7 +90,7 @@ To save and load an item you will have to use the <a href="https://github.com/Ma
 
 ```java
 //Create class
-ItemStackYAMLoader loader = new ItemStackYAMLoader();
+ItemStackLoader loader = new ItemStackLoader();
 
 //Load your confirguration
 YamlConfiguration configuration = plugin.getConfig();
