@@ -55,7 +55,7 @@ example:
 ## NONE_SLOT (<a href="#button-types">top</a>)
 
 Description:
-- The type with the same works as the NONE type but allows to display the same item on several slots, attention the type does not work in multipage.
+- The type with the same works as the NONE type but allows to display the same item on several slots, attention the type does not work in multipage. The type will therefore be present on all pages, it will be called "persistent".
 
 Example:
 ```yml
