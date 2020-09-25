@@ -36,6 +36,25 @@ Here is the information that is valid for all button types.
 * ``action`` Allows you to choose the formula for the verification with place holder, you have SUPERIOR, LOWER, SUPERIOR_OR_EQUAL, LOWER_OR_EQUAL
 * ``placeHolder`` Allows to check an API placeholder variable
 * ``value`` Allows you to set the value for placeholder verification
+* ``sound`` Allows you to have a sound when the player clicks on the button. You have the list of sounds available here: <a herf="https://github.com/CryptoMorin/XSeries/blob/master/src/main/java/com/cryptomorin/xseries/XSound.java">XSound</a>
+* ``volume`` Changing the sound volume
+* ``pitch``Changing the sound pitch
+
+Example:
+```yml
+block: 
+  item:
+    material: GRASS
+    name: "&aBlocks"
+    lore:
+      - "&7Click to access the blocks"
+  type: INVENTORY
+  inventory: "blocks"
+  slot: 20
+  sound: BLOCK_NOTE_BLOCK_PLING
+  volume: 1.3f
+  pitch: 0.8f
+```
 
 ## NONE (<a href="#button-types">top</a>)
 
