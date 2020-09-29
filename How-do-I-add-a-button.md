@@ -182,7 +182,7 @@ Values:
 - ``lore`` Allows to display a different lore than the one defined in the config.yml file.
 - ``buyCommands`` Enables you to run a purchase order list during purchasing.
 - ``sellCommands`` Enables you to run a purchase order list during sale.
-- ``economy`` Allow to change the economy used for the button. By default, the economy will be vault
+- ``economy`` Allow to change the <a href="https://docs.groupez.xyz/zshop/v2/index.html?fr/maxlego08/shop/api/enums/Economy.html">economy</a> used for the button. By default, the economy will be vault
 
 ## ITEM_CONFIRM (<a href="#button-types">top</a>)
 
