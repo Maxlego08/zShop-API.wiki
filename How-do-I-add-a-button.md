@@ -376,6 +376,8 @@ Value:
 - ``commands`` List of commands that will be executed by player.
 - ``consoleCommands`` List of commands that will be executed by console.
 - ``closeInventory`` Allows you to close the inventory before the commands are executed.
+- ``consolePermissionCommands`` Allows commands to be executed at the console only if the player has permission.
+- ``consolePermission`` Permission for the list above
 
 ## ZSPAWNER (<a href="#button-types">top</a>)
 
