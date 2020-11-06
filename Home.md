@@ -52,7 +52,13 @@ test:
       lore:
         - "&7Vous avez &f%statistic_mine_block% &7sur &345&7."
 ```
-
+If you are below version 1.13 you have to do
+```yml
+item:
+  material: SKULL_ITEM
+  data: 3
+  name: "HEAD&a%player_name%"
+```
 ## Errors messages:
 
 | Message: Unable to navigate to the (your inventory name) inventory, please contact an administrator to correct the problem.<br>
