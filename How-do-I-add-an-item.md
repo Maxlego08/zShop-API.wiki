@@ -29,6 +29,7 @@ test2:
     potion: "SPEED"
     splash: true
     extended: true
+    level: 1
   type: NONE
   slot: 33
 ```
