@@ -137,8 +137,11 @@ previous:
     material: 262
     name: "&7Previous page"
   type: PREVIOUS
+  display: true
   slot: 48
 ```
+
+* ``display`` Displays the button even if the page is the first one.
 
 ## NEXT (<a href="#button-types">top</a>)
 
@@ -154,6 +157,8 @@ next:
   type: NEXT
   slot: 50
 ```
+
+* ``display`` Displays the button even if the page is the lest one.
 
 ## ITEM (<a href="#button-types">top</a>)
 
