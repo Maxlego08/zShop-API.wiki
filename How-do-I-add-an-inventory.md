@@ -6,6 +6,9 @@ With zShop you will be able to create as much inventory as you want and navigate
 name: "&eOres &8(&6%page%&f/&e%maxPage%&8)"
 size: 54
 type: DEFAULT
+fillItem:
+  material: GRAY_STAINED_GLASS_PANE
+  name: "&e"
 items:
   back:
     item:
@@ -54,6 +57,12 @@ size: 54
 Then you must define the inventory type, which is DEFAULT by default. Here are the types of inventory available: DEFAULT, BUY, SELL and CONFIRM
 ```yml
 type: DEFAULT
+```
+Vous allez pouvoir remplir l'inventaire d'un certain item avec la fonction ``fillItem``
+```yml
+fillItem:
+  material: GRAY_STAINED_GLASS_PANE
+  name: "&e"
 ```
 All you have to do is add a list of <a href="https://github.com/Maxlego08/zShop-API/wiki/How-do-I-add-a-button">button</a> to your inventory.
 ```yml
