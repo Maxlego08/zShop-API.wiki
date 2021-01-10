@@ -44,6 +44,41 @@ test3:
   slot: 34
 ```
 
+
+## Example leather dye:
+```java
+type: INVENTORY
+slot: 19
+item:
+  material: LEATHER_BOOTS
+  data: 0
+  color: AQUA
+  amount: 1
+  durability: 0
+  name: '&aMobs'
+  lore:
+  - '&7Click to access the mobs'
+inventory: mobs
+```
+Colors: 
+- WHITE
+- SILVER
+- GRAY
+- BLACK
+- RED
+- MAROOM
+- YELLOW
+- OLIVE
+- LIME
+- GREEN
+- AQUA
+- TEAL
+- BLUE
+- NAVY
+- FUCHSIA
+- PURPLE
+- ORANGE
+
 # Now let's move on to the explanation of each element
 
 * material
