@@ -66,3 +66,9 @@ item:
 
 ## Do you still have questions ?
 You can come on discord: https://discord.gg/BuRreMD
+
+## Get ItemButton
+
+```java
+inventoriesManager.getItemButton(itemStack)
+```
