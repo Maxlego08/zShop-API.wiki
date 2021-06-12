@@ -4,6 +4,7 @@
 * PLAYERPOINT
 * TOKENMANAGER
 * MYSQLTOKEN
+* OPTECO
 * CUSTOM
 
 ## Add your own economy
