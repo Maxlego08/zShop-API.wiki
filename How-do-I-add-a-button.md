@@ -39,6 +39,7 @@ Here is the information that is valid for all button types.
 * ``sound`` Allows you to have a sound when the player clicks on the button. You have the list of sounds available here: <a herf="https://github.com/CryptoMorin/XSeries/blob/master/src/main/java/com/cryptomorin/xseries/XSound.java">XSound</a>
 * ``volume`` Changing the sound volume
 * ``pitch``Changing the sound pitch
+* ``close`` Closes the inventory when clicking
 
 Example:
 ```yml
